@@ -47,7 +47,7 @@
 
 * **মূল পরিভাষা:** Terminal, Text-based User Interface, CMD, PowerShell, Command Prompt, Directory, Path, Git Bash, VS Code
 * **কমান্ডসমূহ:** `mkdir`, `touch`, `cd`, `cd ..`, `code .`, `cmd`
-* **সূত্র, তত্ত্ব, তারিখ বা ব্যক্তির নাম:** Unclear from transcript.
+* **সূত্র, তত্ত্ব, তারিখ বা ব্যক্তির নাম:** Unclear from ".
 
 ## শিক্ষকের গুরুত্বারোপকৃত পয়েন্ট
 

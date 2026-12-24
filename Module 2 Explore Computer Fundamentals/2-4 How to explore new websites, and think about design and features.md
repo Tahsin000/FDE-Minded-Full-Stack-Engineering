@@ -47,7 +47,7 @@
 
 * **মূল পরিভাষা:** Design Inspiration, Features, Illustration, Icon, PNG, Library/Package, Creativity, Development
 * **উল্লেখিত প্ল্যাটফর্ম/টুল:** ThemeForest, unDraw, Flaticon, Freepik, Pngwing, ChatGPT, Gemini, React, CSS
-* **সূত্র, তত্ত্ব, তারিখ বা ব্যক্তির নাম:** Unclear from transcript.
+* **সূত্র, তত্ত্ব, তারিখ বা ব্যক্তির নাম:** Unclear from ".
 
 ## শিক্ষকের গুরুত্বারোপকৃত পয়েন্ট
 

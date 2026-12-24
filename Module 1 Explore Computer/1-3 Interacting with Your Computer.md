@@ -61,7 +61,7 @@
 * Settings-এ `Default` লিখে Default Apps-এ গিয়ে Mail, Maps, Music Player ও Web Browser-এর ডিফল্ট নির্ধারণ করা যায়।
 
 
-* উদাহরণ হিসেবে Microsoft Edge-এর বদলে Google Chrome-কে ডিফল্ট ব্রাউজার হিসেবে সেট করার কথা বলা হয়েছে (নির্দিষ্ট Windows সংস্করণের মেনু ধাপ: Unclear from transcript)।
+* উদাহরণ হিসেবে Microsoft Edge-এর বদলে Google Chrome-কে ডিফল্ট ব্রাউজার হিসেবে সেট করার কথা বলা হয়েছে (নির্দিষ্ট Windows সংস্করণের মেনু ধাপ: Unclear from ")।
 
 
 

@@ -56,7 +56,7 @@
 
 * **মূল পরিভাষা:** VS Code, UI, Activity Bar, Status Bar, Extensions, Color Theme, Terminal, Git Bash, Command Prompt, PowerShell, Debug Console, Select Default Profile, Kill Terminal, Hide Activity Bar
 * **কমান্ড/শর্টকাট:** `cmd`, `code .`, `clear`, `Ctrl + Shift + N` (ট্রান্সক্রিপ্টে উল্লিখিত অন্যান্য শর্টকাটের বিস্তারিত অংশত অস্পষ্ট)
-* **সূত্র, তত্ত্ব, তারিখ বা ব্যক্তির নাম:** Unclear from transcript.
+* **সূত্র, তত্ত্ব, তারিখ বা ব্যক্তির নাম:** Unclear from ".
 
 ## শিক্ষকের গুরুত্বারোপকৃত পয়েন্ট
 
