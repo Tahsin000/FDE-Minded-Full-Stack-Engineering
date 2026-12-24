@@ -1,0 +1,1 @@
+# FDE-Minded-Full-Stack-Engineering
