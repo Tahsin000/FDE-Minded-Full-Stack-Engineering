@@ -1,1 +1,1 @@
-# Computer Fundamentals
+# Milestone 00: Getting Ready To Build: Al Superpower Week
